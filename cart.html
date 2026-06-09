@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кошик</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+
+<div class="container py-5">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1>🛒 Кошик</h1>
+
+        <a href="index.html"
+           class="btn btn-outline-light">
+            ← Повернутися
+        </a>
+    </div>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-summary mt-4">
+        <h3>
+            Загалом:
+            <span id="totalPrice">$0</span>
+        </h3>
+
+        <button
+            id="clearCart"
+            class="btn btn-danger mt-3">
+            Очистити кошик
+        </button>
+    </div>
+
+</div>
+
+<script src="cart.js"></script>
+
+</body>
+</html>
+
